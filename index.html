@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEYRA | Premium Clothing</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+header {
+  background: #080808;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+.hero {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 100px 15px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #ccc;
+  letter-spacing: 3px;
+}
+
+.btn {
+  background: white;
+  color: black;
+  border: 1px solid white;
+  padding: 14px 28px;
+  margin-top: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: black;
+  color: white;
+}
+
+.section {
+  padding: 55px 6%;
+  text-align: center;
+}
+
+.section h2 {
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.categories button {
+  background: white;
+  border: 1px solid black;
+  padding: 12px 22px;
+  cursor: pointer;
+}
+
+.categories button:hover {
+  background: black;
+  color: white;
+}
+
+.empty {
+  border: 1px solid #ddd;
+  padding: 50px 15px;
+  margin: 25px auto;
+  max-width: 650px;
+  color: #777;
+}
+
+footer {
+  background: #080808;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer p {
+  margin-top: 12px;
+  color: #aaa;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 11px;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VEYRA</div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#shop">SHOP</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>WEAR YOUR STYLE</h1>
+  <p>DISCOVER THE NEW STANDARD</p>
+  <a href="#shop">
+    <button class="btn">EXPLORE COLLECTION</button>
+  </a>
+</section>
+
+<section class="section" id="shop">
+  <h2>OUR COLLECTION</h2>
+  <p>Find your style. Define your identity.</p>
+
+  <div class="categories">
+    <button>ALL</button>
+    <button>MEN</button>
+    <button>WOMEN</button>
+    <button>ACCESSORIES</button>
+  </div>
+
+  <div class="empty">
+    <h3>YOUR COLLECTION STARTS HERE</h3>
+    <p>Our products will appear here soon.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>VEYRA</h2>
+  <p>STYLE THAT SPEAKS.</p>
+  <p>© 2026 VEYRA. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
